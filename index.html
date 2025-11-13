@@ -12,9 +12,27 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Mea+Culpa&family=Parisienne&display=swap" rel="stylesheet">
 
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="57x57" href="./assets/favicon/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="./assets/favicon/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="./assets/favicon/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="./assets/favicon/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="./assets/favicon/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="./assets/favicon/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="./assets/favicon/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="./assets/favicon/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="./assets/favicon/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="./assets/favicon/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="./assets/favicon/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="./assets/favicon/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
 </head>
-<body>
-  <audio controls autoplay> 
+<body id="playBtn">
+  <audio id="birthdayAudio" autoplay muted> 
     <source src= "./assets/Happy Birthday (Piano Instrumental).mp3" type="audio/mp3"> 
   </audio> 
   <div class="card">
@@ -22,7 +40,7 @@
       <img src="./assets/img/z7221299087481_74343394a3c101cb2d0b3d99642a4496.jpg" alt="">
     </div>
     <div class="card__content">
-      <h1>Happy birthday, my dearest love.</h1>
+      <h1>Happy birthday, my dearest love ❤️</h1>
       <p class="desc">
         Another year has passed, and i’m so grateful to be with you on your special day. Watching you grow and chase your dreams fills my heart with happiness.
 
@@ -30,10 +48,20 @@
 
         I know there are times when life doesn’t go as planned and you might feel down, but please remember that i’m always here — right beside you, ready to share every joy and every struggle.
 
-        <br><br>I love you more than words can say. ❤️
+        <br><br>I love you more than words can say. 
       </p>
       <span class="sign">- Tran Huyen Linh -</span>
     </div>
   </div>
+  <script>
+  const audio = document.getElementById("birthdayAudio");
+  const playBtn = document.getElementById("playBtn");
+
+  // Sau khi user click, bỏ mute và phát nhạc
+  playBtn.addEventListener("click", () => {
+    audio.muted = false;
+    audio.play();
+  });
+</script>
 </body>
 </html>
